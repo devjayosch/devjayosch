@@ -25,8 +25,8 @@ A 15-year-old software engineer and cybersecurity enthusiast. I share some proje
 </p>
 
 
-# Github
+# Discord  
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=devjayosch&theme=dark&hide_border=true" alt="GitHub Streak" height="150" />
-</p>
+<a href="https://discord.com/users/1023320428233625743">
+  <img src="https://lanyard.cnrad.dev/api/1023320428233625743?theme=dark&amp;bg=1a1c1f&amp;borderRadius=15px" alt="jayosch on discord" width="362">
+</a>
