@@ -1,6 +1,8 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devjayosch/devjayosch/main/image.jpg" alt="jayosch the coder" width="100%">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devjayosch/devjayosch/main/assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devjayosch/devjayosch/main/assets/header-light.svg">
+  <img alt="Jayosch - Student and Software Developer" src="https://raw.githubusercontent.com/devjayosch/devjayosch/main/assets/header-dark.svg" width="100%">
+</picture>
 
 # About
 
